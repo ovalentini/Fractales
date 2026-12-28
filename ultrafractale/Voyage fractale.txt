@@ -1,0 +1,86 @@
+🌌 Le voyage fractal : mon ordre de présentation
+
+Ordre	N°	Œuvre	Rôle dans le diaporama
+1	001	Animated Phoenix	Ouverture flamboyante, invitation au voyage
+2	034	Fractal_26	Arabesques roses, transition organique
+3	032	Fractal_24	Lumière et légèreté
+4	014	Fractal_06	Évocation d'un monde végétal
+
+5	021	Fractal_13	Plongée dans un univers cosmique
+6	020	Fractal_12	Spirales mystérieuses sur fond noir
+7	048	Fractal_40	Explosion de détails et de formes
+8	042	Fractal_34	Profondeur et répétitions hypnotiques
+
+9	011	Fractal_03	Retour à une symétrie organique
+10	040	Fractal_32	Composition circulaire chaleureuse
+11	009	Fractal_01	Rupture graphique, orange et bleu
+12	046	Fractal_38	Géométrie éclatée et dynamique
+13	027	Fractal_19	Foisonnement presque cubiste
+
+14	038	Fractal_30	Étoile cristalline, point culminant
+15	025	Fractal_17	Mouvement et élégance des courbes
+16	062	Phoenix Julia 6	Retour aux formes organiques
+
+17	051	Julia 3D Mapping	Apparition d'un univers tridimensionnel
+18	054	Newton	Paysage aquatique mystérieux
+19	059	Nova Mandelbrot 4	Architecture fantastique et reflets
+20	067	Smooth Mandelbrot 5	Final sculptural, bleu et or
+
+🎭 Les cinq mouvements du diaporama
+I. L'éveil (1 à 4)
+Des spirales et des formes lumineuses qui invitent progressivement à entrer dans l'univers fractal.
+
+II. Les profondeurs (5 à 8)
+Des compositions plus mystérieuses, foisonnantes et complexes.
+
+III. Les métamorphoses (9 à 13)
+Une alternance entre symétries, courbes et géométries abstraites.
+
+IV. L'apothéose (14 à 16)
+L'étoile cristalline marque un sommet visuel, suivi de deux œuvres aux mouvements plus fluides.
+
+V. Les mondes imaginaires (17 à 20)
+Les fractales deviennent presque des objets, des paysages et des architectures.
+C'est volontairement la partie la plus évocatrice du parcours.
+
+
+GALERIE ULTRA FRACTAL - SÉLECTION CICP
+======================================
+
+ORDRE | N° FRACTALE | TITRE
+-----------------------------------------------
+
+CHAPITRE I - L'ÉVEIL
+-----------------------------------------------
+01    | 001         | L'Invitation au voyage
+02    | 034         | Les Volutes du printemps
+03    | 032         | Éclosion lumineuse
+04    | 014         | Pollen en dispersion
+
+CHAPITRE II - LES PROFONDEURS
+-----------------------------------------------
+05    | 021         | Abyme cosmique
+06    | 020         | Crevettes cosmiques
+07    | 048         | Big Bang
+08    | 042         | L'Éventail des infinis
+
+CHAPITRE III - LES MÉTAMORPHOSES
+-----------------------------------------------
+09    | 011         | Floraison infinie
+10    | 040         | Œil lumineux
+11    | 009         | Rupture lumineuse
+12    | 046         | Éclats géométriques
+13    | 027         | Manifeste cubiste
+
+CHAPITRE IV - L'APOTHÉOSE
+-----------------------------------------------
+14    | 038         | Étoile cristalline
+15    | 025         | La Couronne des possibles
+16    | 062         | Le Carnaval des chimères
+
+CHAPITRE V - LES MONDES IMAGINAIRES
+-----------------------------------------------
+17    | 051         | La Spirale des origines
+18    | 054         | Mystères aquatiques
+19    | 059         | La Cité des reflets
+20    | 067         | L'Or des profondeurs
