@@ -1,7 +1,7 @@
 🌌 Le voyage fractal : mon ordre de présentation
 
 Ordre	N°	Œuvre	Rôle dans le diaporama
-1	001	Animated Phoenix	Ouverture flamboyante, invitation au voyage
+1	001	Animated_Phoenix	Ouverture flamboyante, invitation au voyage
 2	034	Fractal_26	Arabesques roses, transition organique
 3	032	Fractal_24	Lumière et légèreté
 4	014	Fractal_06	Évocation d'un monde végétal
@@ -19,12 +19,12 @@ Ordre	N°	Œuvre	Rôle dans le diaporama
 
 14	038	Fractal_30	Étoile cristalline, point culminant
 15	025	Fractal_17	Mouvement et élégance des courbes
-16	062	Phoenix Julia 6	Retour aux formes organiques
+16	062	Phoenix_Julia_6	Retour aux formes organiques
 
-17	051	Julia 3D Mapping	Apparition d'un univers tridimensionnel
+17	051	Julia_3D_Mapping	Apparition d'un univers tridimensionnel
 18	054	Newton	Paysage aquatique mystérieux
-19	059	Nova Mandelbrot 4	Architecture fantastique et reflets
-20	067	Smooth Mandelbrot 5	Final sculptural, bleu et or
+19	059	Nova_Mandelbrot_4	Architecture fantastique et reflets
+20	067	Smooth_Mandelbrot_5	Final sculptural, bleu et or
 
 🎭 Les cinq mouvements du diaporama
 I. L'éveil (1 à 4)
